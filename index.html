@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Present Simple - Worksheet</title>
+    <style>
+        /* Variables de color para un Dark Mode Premium */
+        :root {
+            --bg-gradient-1: #0f172a;
+            --bg-gradient-2: #1e1b4b;
+            --card-bg: rgba(255, 255, 255, 0.03);
+            --card-border: rgba(255, 255, 255, 0.08);
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent: #38bdf8;
+            --accent-glow: rgba(56, 189, 248, 0.4);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Scroll Suave */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            background: linear-gradient(135deg, var(--bg-gradient-1) 0%, var(--bg-gradient-2) 100%);
+            color: var(--text-main);
+            min-height: 100vh;
+            padding: 4rem 2rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        h1 {
+            margin-bottom: 3rem;
+            font-size: 3rem;
+            text-align: center;
+            font-weight: 800;
+            letter-spacing: -1px;
+            background: linear-gradient(to right, #38bdf8, #818cf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 10px 30px rgba(56, 189, 248, 0.2);
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            max-width: 800px;
+            width: 100%;
+        }
+
+        /* Efecto Glassmorphism y Flote */
+        .card {
+            background: var(--card-bg);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid var(--card-border);
+            border-radius: 16px;
+            padding: 2rem;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Animación al hacer Hover (Flote) */
+        .card:hover {
+            transform: translateY(-8px) scale(1.01);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3), 0 0 20px var(--accent-glow);
+            border-color: rgba(255, 255, 255, 0.2);
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: var(--accent);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .card:hover::before {
+            opacity: 1;
+        }
+
+        .number {
+            font-size: 0.875rem;
+            color: var(--text-muted);
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+            display: block;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .sentence {
+            font-size: 1.25rem;
+            line-height: 1.6;
+        }
+
+        .answer {
+            color: var(--accent);
+            font-weight: 700;
+            border-bottom: 2px dashed var(--accent);
+            padding: 0 0.25rem;
+        }
+
+        .hint {
+            display: inline-block;
+            margin-top: 1rem;
+            font-size: 0.875rem;
+            color: var(--text-muted);
+            background: rgba(0,0,0,0.2);
+            padding: 0.25rem 0.75rem;
+            border-radius: 999px;
+        }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 2rem; }
+            .card { padding: 1.5rem; }
+            .sentence { font-size: 1.1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Present Simple Worksheet</h1>
+
+    <div class="container">
+        
+        <div class="card">
+            <span class="number">Question 1</span>
+            <p class="sentence">Sarah <span class="answer">walks</span> to her school every day.</p>
+            <span class="hint">(to walk)</span>
+        </div>
+
+        <div class="card">
+            <span class="number">Question 2</span>
+            <p class="sentence">My grandparents <span class="answer">don't have lunch</span> at 12:00 A.M.</p>
+            <span class="hint">(not - to have lunch)</span>
+        </div>
+
+        <div class="card">
+            <span class="number">Question 3</span>
+            <p class="sentence">Jake <span class="answer">does</span> his homework after watching T.V.</p>
+            <span class="hint">(to do)</span>
+        </div>
+
+        <div class="card">
+            <span class="number">Question 4</span>
+            <p class="sentence">Mrs. Morgan <span class="answer">doesn't teach</span> Geography in my school.</p>
+            <span class="hint">(not - to teach)</span>
+        </div>
+
+        <div class="card">
+            <span class="number">Question 5</span>
+            <p class="sentence">Kate’s mother <span class="answer">cooks</span> very good.</p>
+            <span class="hint">(to cook)</span>
+        </div>
+
+        <div class="card">
+            <span class="number">Question 6</span>
+            <p class="sentence">Mr. and Mrs. Ribeiro <span class="answer">live</span> in a big apartment.</p>
+            <span class="hint">(to live)</span>
+        </div>
+
+        <div class="card">
+            <span class="number">Question 7</span>
+            <p class="sentence">Today, Juliet <span class="answer">doesn't drive</span> her car to college.</p>
+            <span class="hint">(not - to drive)</span>
+        </div>
+
+        <div class="card">
+            <span class="number">Question 8</span>
+            <p class="sentence">Bill <span class="answer">studies</span> English three times a week.</p>
+            <span class="hint">(to study)</span>
+        </div>
+
+        <div class="card">
+            <span class="number">Question 9</span>
+            <p class="sentence">Bob’s friends <span class="answer">don't wash</span> their clothes on Friday.</p>
+            <span class="hint">(not - to wash)</span>
+        </div>
+
+        <div class="card">
+            <span class="number">Question 10</span>
+            <p class="sentence">My neighbor’s dog <span class="answer">barks</span> at night.</p>
+            <span class="hint">(to bark)</span>
+        </div>
+
+        <div class="card">
+            <span class="number">Question 11</span>
+            <p class="sentence">Those young people <span class="answer">like</span> ice cream every weekend.</p>
+            <span class="hint">(to like)</span>
+        </div>
+
+        <div class="card">
+            <span class="number">Question 12</span>
+            <p class="sentence">Maggie <span class="answer">works</span> in the downtown.</p>
+            <span class="hint">(to work)</span>
+        </div>
+
+        <div class="card">
+            <span class="number">Question 13</span>
+            <p class="sentence">The little bird <span class="answer">loves</span> the big bird sing.</p>
+            <span class="hint">(to love)</span>
+        </div>
+
+        <div class="card">
+            <span class="number">Question 14</span>
+            <p class="sentence">Ted <span class="answer">doesn't do</span> any activity after he <span class="answer">gets</span> home.</p>
+            <span class="hint">(not - to do / to get)</span>
+        </div>
+
+        <div class="card">
+            <span class="number">Question 15</span>
+            <p class="sentence">My girlfriend <span class="answer">needs to open</span> the door for me.</p>
+            <span class="hint">(to need / to open)</span>
+        </div>
+
+        <div class="card">
+            <span class="number">Question 16</span>
+            <p class="sentence">I <span class="answer">don't like</span> to eat fish, but I <span class="answer">love</span> it.</p>
+            <span class="hint">(not - to like / to love)</span>
+        </div>
+
+        <div class="card">
+            <span class="number">Question 17</span>
+            <p class="sentence">You <span class="answer">speak</span> Spanish as if you were from Spain.</p>
+            <span class="hint">(to speak)</span>
+        </div>
+
+        <div class="card">
+            <span class="number">Question 18</span>
+            <p class="sentence">My classmate <span class="answer">doesn't know</span> how to do this exercise.</p>
+            <span class="hint">(not - to know)</span>
+        </div>
+
+        <div class="card">
+            <span class="number">Question 19</span>
+            <p class="sentence">This medicine really <span class="answer">works</span>.</p>
+            <span class="hint">(to work)</span>
+        </div>
+
+        <div class="card">
+            <span class="number">Question 20</span>
+            <p class="sentence">When it’s very hot, Lucy <span class="answer">drinks</span> a glass of cold lemonade.</p>
+            <span class="hint">(to drink)</span>
+        </div>
+
+    </div>
+
+</body>
+</html>
